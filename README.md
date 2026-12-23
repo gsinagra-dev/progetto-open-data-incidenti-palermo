@@ -14,8 +14,8 @@ Esplorare la distribuzione degli incidenti stradali a Palermo per **tipologia**,
 ## Struttura della repository
 * `sinistri.db` – Database SQLite contenente il dataset completo.
 * `incidenti_per_tipo.csv` – Tabella riepilogativa estratta via SQL.
-* `dashboard_palermo.pbix` – File di progetto Power BI.
-* `dashboard.png` – Anteprima della dashboard finale.
+* `visualizzazione powerbi.pbix` – File di progetto Power BI.
+* `Screenshot dashboardpb.png` – Anteprima della dashboard finale.
 
 ## Legenda tipologie di incidente
 | Sigla | Significato | Totale |
@@ -31,4 +31,4 @@ La dashboard include:
 * **Totale incidenti per mese** (grafico a barre)
 * **Distribuzione geografica degli incidenti** (mappa con coordinate `Latitudine` e `Longitudine`)
 
-![Dashboard Power BI](dashboard.png)
+![Dashboard Power BI](Screenshot%20dashboardpb.png)
