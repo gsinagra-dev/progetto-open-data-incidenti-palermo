@@ -31,4 +31,4 @@ La dashboard include:
 * **Totale incidenti per mese** (grafico a barre)
 * **Distribuzione geografica degli incidenti** (mappa con coordinate `Latitudine` e `Longitudine`)
 
-![Dashboard Power BI](dashboard.png)
+![Dashboard Power BI](Screenshot%20dashboardpb.png)
