@@ -15,7 +15,7 @@ Esplorare la distribuzione degli incidenti stradali a Palermo per **tipologia**,
 * `sinistri.db` – Database SQLite contenente il dataset completo.
 * `incidenti_per_tipo.csv` – Tabella riepilogativa estratta via SQL.
 * `dashboard_palermo.pbix` – File di progetto Power BI.
-* `dashboard.png` – Anteprima della dashboard finale.
+* `Screenshot dashboardpb.png` – Anteprima della dashboard finale.
 
 ## Legenda tipologie di incidente
 | Sigla | Significato | Totale |
