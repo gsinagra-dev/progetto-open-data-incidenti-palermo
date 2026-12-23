@@ -1,6 +1,6 @@
 # 🚦 Analisi Incidenti Stradali a Palermo (Open Data)
 
-Progetto di data analysis e data visualization sugli incidenti stradali nel Comune di Palermo, realizzato a partire da dataset Open Data in formato CSV e presentato tramite dashboard interattiva su **Power BI Desktop**.
+Progetto di data analysis e data visualization sugli incidenti stradali avvenuti nel Comune di Palermo nell'anno 2023, realizzato a partire da dataset Open Data in formato CSV e presentato tramite dashboard interattiva su **Power BI Desktop**.
 
 ## 🎯 Obiettivi del progetto
 - Analizzare la distribuzione degli incidenti per **tipologia** (`F`, `C`, `R`, `M`) e l'**andamento mensile**.
